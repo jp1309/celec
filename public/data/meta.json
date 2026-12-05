@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-04T15:34:33.500091+00:00",
+  "generated_at_utc": "2026-12-05T14:01:27.044969+00:00",
   "produccion": {
-    "rows": 12640,
+    "rows": 12645,
     "years": [
       2020,
       2021,
@@ -23,7 +23,7 @@
     ]
   },
   "hidrologia": {
-    "rows": 22590,
+    "rows": 22599,
     "years": [
       2020,
       2021,
@@ -46,9 +46,9 @@
     ]
   },
   "ccs": {
-    "rows": 996,
+    "rows": 997,
     "fecha_min": "2024-01-01",
-    "fecha_max": "2026-12-02",
+    "fecha_max": "2026-12-03",
     "ultimo_coca": 211.83,
     "ultimo_css": 184.07,
     "ultimo_frente": 27.76,
