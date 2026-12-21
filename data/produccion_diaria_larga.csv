@@ -12714,8 +12714,13 @@ date,year,doy365,mmdd,series,metric,value,is_placeholder
 2026-12-19,2026,353,19-dic,Minas San Francisco,Energía (MWh),3519.0,0
 2026-12-19,2026,353,19-dic,Molino,Energía (MWh),6681.077961000001,0
 2026-12-19,2026,353,19-dic,Sopladora,Energía (MWh),3916.4512129999994,0
-2026-12-20,2026,354,20-dic,CSR (Mol+Maz+Sop+MSF),Energía (MWh),277.915301,0
-2026-12-20,2026,354,20-dic,Mazar,Energía (MWh),0.0,0
-2026-12-20,2026,354,20-dic,Minas San Francisco,Energía (MWh),147.0,0
-2026-12-20,2026,354,20-dic,Molino,Energía (MWh),81.479201,0
-2026-12-20,2026,354,20-dic,Sopladora,Energía (MWh),49.4361,0
+2026-12-20,2026,354,20-dic,CSR (Mol+Maz+Sop+MSF),Energía (MWh),15317.221033000002,0
+2026-12-20,2026,354,20-dic,Mazar,Energía (MWh),707.704833,0
+2026-12-20,2026,354,20-dic,Minas San Francisco,Energía (MWh),2042.0,0
+2026-12-20,2026,354,20-dic,Molino,Energía (MWh),7903.932238,0
+2026-12-20,2026,354,20-dic,Sopladora,Energía (MWh),4663.583962000001,0
+2026-12-21,2026,355,21-dic,CSR (Mol+Maz+Sop+MSF),Energía (MWh),1207.432751,0
+2026-12-21,2026,355,21-dic,Mazar,Energía (MWh),0.0,0
+2026-12-21,2026,355,21-dic,Minas San Francisco,Energía (MWh),308.45,0
+2026-12-21,2026,355,21-dic,Molino,Energía (MWh),566.215228,0
+2026-12-21,2026,355,21-dic,Sopladora,Energía (MWh),332.767523,0
