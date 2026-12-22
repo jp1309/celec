@@ -12709,18 +12709,23 @@ date,year,doy365,mmdd,series,metric,value,is_placeholder
 2026-12-18,2026,352,18-dic,Minas San Francisco,Energía (MWh),2240.5,0
 2026-12-18,2026,352,18-dic,Molino,Energía (MWh),11109.76779,0
 2026-12-18,2026,352,18-dic,Sopladora,Energía (MWh),6524.376012,0
-2026-12-19,2026,353,19-dic,CSR (Mol+Maz+Sop+MSF),Energía (MWh),14685.829119,0
+2026-12-19,2026,353,19-dic,CSR (Mol+Maz+Sop+MSF),Energía (MWh),14685.830114,0
 2026-12-19,2026,353,19-dic,Mazar,Energía (MWh),569.299945,0
 2026-12-19,2026,353,19-dic,Minas San Francisco,Energía (MWh),3519.0,0
-2026-12-19,2026,353,19-dic,Molino,Energía (MWh),6681.077961000001,0
+2026-12-19,2026,353,19-dic,Molino,Energía (MWh),6681.078956000001,0
 2026-12-19,2026,353,19-dic,Sopladora,Energía (MWh),3916.4512129999994,0
 2026-12-20,2026,354,20-dic,CSR (Mol+Maz+Sop+MSF),Energía (MWh),15317.221033000002,0
 2026-12-20,2026,354,20-dic,Mazar,Energía (MWh),707.704833,0
 2026-12-20,2026,354,20-dic,Minas San Francisco,Energía (MWh),2042.0,0
 2026-12-20,2026,354,20-dic,Molino,Energía (MWh),7903.932238,0
 2026-12-20,2026,354,20-dic,Sopladora,Energía (MWh),4663.583962000001,0
-2026-12-21,2026,355,21-dic,CSR (Mol+Maz+Sop+MSF),Energía (MWh),1207.432751,0
-2026-12-21,2026,355,21-dic,Mazar,Energía (MWh),0.0,0
-2026-12-21,2026,355,21-dic,Minas San Francisco,Energía (MWh),308.45,0
-2026-12-21,2026,355,21-dic,Molino,Energía (MWh),566.215228,0
-2026-12-21,2026,355,21-dic,Sopladora,Energía (MWh),332.767523,0
+2026-12-21,2026,355,21-dic,CSR (Mol+Maz+Sop+MSF),Energía (MWh),17846.367828,0
+2026-12-21,2026,355,21-dic,Mazar,Energía (MWh),1343.807361,0
+2026-12-21,2026,355,21-dic,Minas San Francisco,Energía (MWh),4623.95,0
+2026-12-21,2026,355,21-dic,Molino,Energía (MWh),7498.128058,0
+2026-12-21,2026,355,21-dic,Sopladora,Energía (MWh),4380.482409,0
+2026-12-22,2026,356,22-dic,CSR (Mol+Maz+Sop+MSF),Energía (MWh),1899.469258,0
+2026-12-22,2026,356,22-dic,Mazar,Energía (MWh),0.0,0
+2026-12-22,2026,356,22-dic,Minas San Francisco,Energía (MWh),1666.5,0
+2026-12-22,2026,356,22-dic,Molino,Energía (MWh),144.46154099999998,0
+2026-12-22,2026,356,22-dic,Sopladora,Energía (MWh),88.507717,0
