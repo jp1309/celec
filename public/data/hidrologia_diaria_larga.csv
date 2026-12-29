@@ -22796,12 +22796,21 @@ date,year,doy365,mmdd,series,metric,value,is_placeholder
 2026-12-27,2026,361,27-dic,Molino,Cota (msnm),1986.0579370541666,0
 2026-12-27,2026,361,27-dic,Sopladora,Caudal (m³/s),52.5034276,0
 2026-12-27,2026,361,27-dic,Sopladora,Cota (msnm),1314.8678944999997,0
-2026-12-28,2026,362,28-dic,Cuenca del Rio Paute,Caudal (m³/s),64.0916125,0
-2026-12-28,2026,362,28-dic,Mazar,Caudal (m³/s),48.76023333250001,0
-2026-12-28,2026,362,28-dic,Mazar,Cota (msnm),2131.077875,0
-2026-12-28,2026,362,28-dic,Minas San Francisco,Caudal (m³/s),63.04317222499999,0
-2026-12-28,2026,362,28-dic,Minas San Francisco,Cota (msnm),791.12625,0
-2026-12-28,2026,362,28-dic,Molino,Caudal (m³/s),13.845229125000001,0
-2026-12-28,2026,362,28-dic,Molino,Cota (msnm),1985.1399231125001,0
-2026-12-28,2026,362,28-dic,Sopladora,Caudal (m³/s),8.7699399375,0
-2026-12-28,2026,362,28-dic,Sopladora,Cota (msnm),1314.9827575625,0
+2026-12-28,2026,362,28-dic,Cuenca del Rio Paute,Caudal (m³/s),64.70836666666666,0
+2026-12-28,2026,362,28-dic,Mazar,Caudal (m³/s),44.22505326375,0
+2026-12-28,2026,362,28-dic,Mazar,Cota (msnm),2130.9912500000005,0
+2026-12-28,2026,362,28-dic,Minas San Francisco,Caudal (m³/s),60.35362160833335,0
+2026-12-28,2026,362,28-dic,Minas San Francisco,Cota (msnm),790.6752083333332,0
+2026-12-28,2026,362,28-dic,Molino,Caudal (m³/s),75.14621566666666,0
+2026-12-28,2026,362,28-dic,Molino,Cota (msnm),1985.3200334208332,0
+2026-12-28,2026,362,28-dic,Sopladora,Caudal (m³/s),61.2928439375,0
+2026-12-28,2026,362,28-dic,Sopladora,Cota (msnm),1315.033020016667,0
+2026-12-29,2026,363,29-dic,Cuenca del Rio Paute,Caudal (m³/s),96.3426625,0
+2026-12-29,2026,363,29-dic,Mazar,Caudal (m³/s),84.52449514000001,0
+2026-12-29,2026,363,29-dic,Mazar,Cota (msnm),2131.0512499999995,0
+2026-12-29,2026,363,29-dic,Minas San Francisco,Caudal (m³/s),53.5507678375,0
+2026-12-29,2026,363,29-dic,Minas San Francisco,Cota (msnm),789.0262499999999,0
+2026-12-29,2026,363,29-dic,Molino,Caudal (m³/s),14.987227625,0
+2026-12-29,2026,363,29-dic,Molino,Cota (msnm),1985.544746575,0
+2026-12-29,2026,363,29-dic,Sopladora,Caudal (m³/s),9.2593894,0
+2026-12-29,2026,363,29-dic,Sopladora,Cota (msnm),1314.8552246000002,0
