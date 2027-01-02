@@ -22832,12 +22832,21 @@ date,year,doy365,mmdd,series,metric,value,is_placeholder
 2026-12-31,2026,365,31-dic,Molino,Cota (msnm),1988.129671708333,0
 2026-12-31,2026,365,31-dic,Sopladora,Caudal (m³/s),40.98700991666667,0
 2026-12-31,2026,365,31-dic,Sopladora,Cota (msnm),1314.77608745,0
-2027-01-01,2027,1,01-ene,Cuenca del Rio Paute,Caudal (m³/s),90.984175,0
-2027-01-01,2027,1,01-ene,Mazar,Caudal (m³/s),40.91103358875,0
-2027-01-01,2027,1,01-ene,Mazar,Cota (msnm),2130.065,0
-2027-01-01,2027,1,01-ene,Minas San Francisco,Caudal (m³/s),73.1741051,0
-2027-01-01,2027,1,01-ene,Minas San Francisco,Cota (msnm),791.7149999999999,0
-2027-01-01,2027,1,01-ene,Molino,Caudal (m³/s),54.75669325,0
-2027-01-01,2027,1,01-ene,Molino,Cota (msnm),1988.811972175,0
-2027-01-01,2027,1,01-ene,Sopladora,Caudal (m³/s),59.78262543749999,0
-2027-01-01,2027,1,01-ene,Sopladora,Cota (msnm),1314.9231872625,0
+2027-01-01,2027,1,01-ene,Cuenca del Rio Paute,Caudal (m³/s),86.2012,0
+2027-01-01,2027,1,01-ene,Mazar,Caudal (m³/s),40.60146100208333,0
+2027-01-01,2027,1,01-ene,Mazar,Cota (msnm),2130.2767049958334,0
+2027-01-01,2027,1,01-ene,Minas San Francisco,Caudal (m³/s),76.28754160416669,0
+2027-01-01,2027,1,01-ene,Minas San Francisco,Cota (msnm),792.3874999999998,0
+2027-01-01,2027,1,01-ene,Molino,Caudal (m³/s),47.11041966666667,0
+2027-01-01,2027,1,01-ene,Molino,Cota (msnm),1988.4655477291665,0
+2027-01-01,2027,1,01-ene,Sopladora,Caudal (m³/s),48.14047664166666,0
+2027-01-01,2027,1,01-ene,Sopladora,Cota (msnm),1314.9529113833335,0
+2027-01-02,2027,2,02-ene,Cuenca del Rio Paute,Caudal (m³/s),57.073883333333335,0
+2027-01-02,2027,2,02-ene,Mazar,Caudal (m³/s),53.79543194166666,0
+2027-01-02,2027,2,02-ene,Mazar,Cota (msnm),2130.6916666666666,0
+2027-01-02,2027,2,02-ene,Minas San Francisco,Caudal (m³/s),99.29739076666665,0
+2027-01-02,2027,2,02-ene,Minas San Francisco,Cota (msnm),792.4766666666668,0
+2027-01-02,2027,2,02-ene,Molino,Caudal (m³/s),7.941909833333334,0
+2027-01-02,2027,2,02-ene,Molino,Cota (msnm),1988.2328491166666,0
+2027-01-02,2027,2,02-ene,Sopladora,Caudal (m³/s),0.0,0
+2027-01-02,2027,2,02-ene,Sopladora,Cota (msnm),1314.7507323999998,0
